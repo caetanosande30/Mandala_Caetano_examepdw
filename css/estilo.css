@@ -1,0 +1,173 @@
+/* Regra geral: box-sizing faz o padding e a borda ficarem dentro da largura */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* Selector de ID (#) */
+#topo {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Flexbox: menu em linha */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+/* Selector :hover */
+nav a:hover {
+  background-color: #ff6a00;
+}
+
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+/* Selector de classe (.) */
+.caixa {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 3px 3px 8px gray;
+}
+
+h2 {
+  color: #ff6a00;
+  margin-bottom: 10px;
+}
+
+ul {
+  margin-left: 20px;
+}
+
+/* Flexbox: duas caixas lado a lado */
+.info {
+  display: flex;
+  gap: 20px;
+}
+
+.info .caixa {
+  flex: 1;
+}
+
+/* Grid: 3 colunas de imagens */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.actividade {
+  text-align: center;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  transition: opacity 0.3s;
+}
+
+/* Tabela */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #222;
+  color: white;
+}
+
+/* Formulário */
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #999;
+  border-radius: 6px;
+}
+
+input:focus, select:focus, textarea:focus {
+  border: 2px solid #ff6a00;
+}
+
+button {
+  background-color: #ff6a00;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #cc5500;
+}
+
+#resultado, #erros {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+}
+
+/* @media: ecrãs pequenos (telemóvel) */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .info {
+    flex-direction: column;
+  }
+
+  .galeria {
+    grid-template-columns: 1fr;
+  }
+}
