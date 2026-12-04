@@ -1,8 +1,9 @@
 # Atlas-Gym
-
+  
 **Nome:** Caetano Sande Domingos Mandala
 
-**Cadeira:** Programação de Design Web (PDW) - Exame Normal - Universidade Licungo
+**Cadeira:** Programação de Design Web (PDW) - Exame Normal 
+
 
 ## Descrição do site
 Site de um ginási com 4 páginas ligadas por um menu:
