@@ -1,38 +1,23 @@
-// ---------- 1. Mudar a cor de fundo (evento click) ----------
+// ---------- 1. Modo escuro: muda a cor do site inteiro (evento click) ----------
 const botaoCor = document.getElementById("botaoCor");
 
-if (botaoCor) {
-  let corAlterada = false;
+// Se o modo escuro foi escolhido antes, aplica-o ao abrir a página
+if (localStorage.getItem("tema") === "escuro") {
+  document.body.className = "escuro";
+}
 
+if (botaoCor) {
   botaoCor.addEventListener("click", function () {
-    if (corAlterada === false) {
-      document.body.style.backgroundColor = "#6e4c00";
-      corAlterada = true;
+    if (document.body.className === "escuro") {
+      document.body.className = "";
+      localStorage.setItem("tema", "claro");
     } else {
-      document.body.style.backgroundColor = "#f2f2f2";
-      corAlterada = false;
+      document.body.className = "escuro";
+      localStorage.setItem("tema", "escuro");
     }
   });
 }
 
-// ---------- 2. Efeito do rato nas imagens (eventos mouseover e mouseout) ----------
-function efeitoRato(id) {
-  const imagem = document.getElementById(id);
-
-  if (imagem) {
-    imagem.addEventListener("mouseover", function () {
-      imagem.style.opacity = "0.6";
-    });
-
-    imagem.addEventListener("mouseout", function () {
-      imagem.style.opacity = "1";
-    });
-  }
-}
-
-efeitoRato("img1");
-efeitoRato("img2");
-efeitoRato("img3");
 
 // ---------- 3. Funcionalidade do cenário: calcular a mensalidade (evento click) ----------
 const botaoCalcular = document.getElementById("botaoCalcular");
