@@ -171,3 +171,62 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* ---------- Modo escuro (classe "escuro" no body) ---------- */
+body.escuro {
+  background-color: black;
+  color: white;
+}
+
+body.escuro #topo {
+  background-color: #111;
+  border-bottom: 2px solid white;
+}
+
+body.escuro .caixa {
+  background-color: #111;
+  border: 1px solid white;
+  box-shadow: none;
+}
+
+body.escuro h2 {
+  color: #ff6a00;
+}
+
+body.escuro th {
+  background-color: white;
+  color: black;
+}
+
+body.escuro th, body.escuro td {
+  border: 1px solid white;
+}
+
+body.escuro input, body.escuro select, body.escuro textarea {
+  background-color: black;
+  color: white;
+  border: 1px solid white;
+}
+
+body.escuro input:focus, body.escuro select:focus, body.escuro textarea:focus {
+  border: 2px solid #ff6a00;
+}
+
+body.escuro button {
+  background-color: #ff6a00;
+  color: black;
+}
+
+body.escuro button:hover {
+  background-color: white;
+}
+
+body.escuro nav a:hover {
+  background-color: #ff6a00;
+  color: black;
+}
+
+body.escuro footer {
+  color: white;
+}
