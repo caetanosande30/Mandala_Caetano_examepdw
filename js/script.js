@@ -6,7 +6,7 @@ if (botaoCor) {
 
   botaoCor.addEventListener("click", function () {
     if (corAlterada === false) {
-      document.body.style.backgroundColor = "#e8bc98";
+      document.body.style.backgroundColor = "#6e4c00";
       corAlterada = true;
     } else {
       document.body.style.backgroundColor = "#f2f2f2";
