@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planos - Atlas-Gym</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+  <header id="topo">
+    <h1>Atlas-Gym</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre nós</a>
+      <a href="servicos.html">Planos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="caixa">
+      <h2>Planos e preços</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Plano</th>
+            <th>Duração</th>
+            <th>Preço por mês</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mensal</td>
+            <td>1 a 2 meses</td>
+            <td>1000 MT</td>
+          </tr>
+          <tr>
+            <td>Trimestral</td>
+            <td>3 a 11 meses</td>
+            <td>900 MT</td>
+          </tr>
+          <tr>
+            <td>Anual</td>
+            <td>12 meses ou mais</td>
+            <td>800 MT</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="caixa" id="calculadora">
+      <h2>Calcula a tua mensalidade</h2>
+
+      <label for="meses">Quantos meses queres treinar?</label>
+      <input type="number" id="meses" value="1">
+
+      <button id="botaoCalcular" type="button">Calcular total</button>
+      <p id="resultado"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Atlas-Gym - Beira, Moçambique</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

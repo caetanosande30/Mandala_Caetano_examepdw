@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Atlas-Gym</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+  <header id="topo">
+    <h1>Atlas-Gym</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre nós</a>
+      <a href="servicos.html">Planos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="caixa">
+      <h2>Envia-nos uma mensagem</h2>
+
+      <form id="formulario" action="contacto.html" method="get" novalidate>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="O teu nome" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+
+        <label for="telefone">Telefone (9 dígitos):</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="841234567" required>
+
+        <label for="data">Data da aula experimental:</label>
+        <input type="date" id="data" name="data">
+
+        <label for="assunto">Assunto:</label>
+        <select id="assunto" name="assunto">
+          <option value="inscricao">Inscrição</option>
+          <option value="duvida">Dúvida</option>
+          <option value="sugestao">Sugestão</option>
+        </select>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreve aqui" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+
+      <p id="erros"></p>
+    </section>
+
+    <section class="caixa">
+      <h2>Os nossos contactos</h2>
+      <ul>
+        <li>Telefone: 86 1186 139</li>
+        <li>Email: atlasgymac@gmail.com</li>
+        <li>Endereço: Beira, Moçambique</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Atlas-Gym - Beira, Moçambique</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
